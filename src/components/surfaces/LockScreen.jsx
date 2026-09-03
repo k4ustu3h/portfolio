@@ -28,6 +28,7 @@ export default function LockScreen() {
 				className="lock-screen-image"
 				fill
 				priority
+				sizes="(max-width: 768px) 100vw, 33vw"
 				src={wallpaper.src}
 				style={{
 					objectFit: "cover",

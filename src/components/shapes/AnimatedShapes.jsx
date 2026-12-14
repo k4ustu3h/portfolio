@@ -33,7 +33,6 @@ export default function AnimatedShapes({ xs }) {
 				name={shapeOne}
 				style={{
 					animation: "spin 10s linear infinite",
-					transition: "all 0.5s ease",
 					"--m3e-shape-container-color":
 						"var(--md-sys-color-secondary)",
 					"--m3e-shape-size": xs ? "16vw" : "6vw",
@@ -43,7 +42,6 @@ export default function AnimatedShapes({ xs }) {
 				name={shapeTwo}
 				style={{
 					animation: "spin 15s linear infinite reverse",
-					transition: "all 0.5s ease",
 					"--m3e-shape-container-color":
 						"var(--md-sys-color-tertiary)",
 					"--m3e-shape-size": xs ? "10vw" : "4vw",

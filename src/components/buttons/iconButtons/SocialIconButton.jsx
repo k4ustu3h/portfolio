@@ -28,8 +28,8 @@ const iconMap = {
 export default function SocialIconButton() {
 	return (
 		<div
+			className="social-icon-buttons"
 			style={{
-				color: "section.footer.text",
 				display: "flex",
 				flexWrap: "wrap",
 				gap: 1,
@@ -42,7 +42,6 @@ export default function SocialIconButton() {
 				return (
 					<M3eIconButton
 						aria-label={social.label}
-						color="inherit"
 						href={social.link}
 						key={social.icon}
 					>

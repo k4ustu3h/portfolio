@@ -14,7 +14,6 @@ export default function Footer() {
 				alignItems: "center",
 				backgroundColor: "var(--md-sys-color-tertiary-container)",
 				bottom: 0,
-				color: "var(--md-sys-color-on-tertiary-container)",
 				display: "flex",
 				flexDirection: "column",
 				gap: "16px",

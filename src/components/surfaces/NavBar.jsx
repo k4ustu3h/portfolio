@@ -11,7 +11,7 @@ import breakpoints from "@/styles/breakpoints.json";
 
 import ScrollToTop from "@/components/buttons/ScrollToTop";
 
-export default function NavBar({ bgColor }) {
+export default function NavBar() {
 	const xs = useMediaQuery(breakpoints.width.xs);
 
 	const router = useRouter();
@@ -35,15 +35,19 @@ export default function NavBar({ bgColor }) {
 			<M3eAppBar
 				id="back-to-top-anchor"
 				style={{
-					fontVariationSettings: `"ROND" 100`,
-					padding: "16px",
-					...(bgColor && { "--m3e-app-bar-container-color": bgColor }),
+					"--m3e-app-bar-padding-left": "20px",
+					"--m3e-app-bar-padding-right": "20px",
+					"--m3e-app-bar-small-container-height": "96px",
 				}}
 			>
 				<M3eHeading slot="leading" className="logo">
 					kl.
 				</M3eHeading>
-				<M3eButtonGroup slot="trailing" variant="connected">
+				<M3eButtonGroup
+					slot="trailing"
+					style={{ fontVariationSettings: `"ROND" 100` }}
+					variant="connected"
+				>
 					{pages.map((page) => {
 						const isNextRoute =
 							page.label === "Home" ||

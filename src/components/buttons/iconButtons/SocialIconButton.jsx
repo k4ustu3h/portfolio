@@ -1,3 +1,4 @@
+import { M3eButtonGroup } from "@m3e/react/button-group";
 import { M3eIconButton } from "@m3e/react/icon-button";
 
 import SiDiscord from "@icons-pack/react-simple-icons/icons/SiDiscord";
@@ -27,15 +28,7 @@ const iconMap = {
 
 export default function SocialIconButton() {
 	return (
-		<div
-			className="social-icon-buttons"
-			style={{
-				display: "flex",
-				flexWrap: "wrap",
-				gap: 1,
-				justifyContent: "center",
-			}}
-		>
+		<M3eButtonGroup className="social-icon-buttons">
 			{socials.map((social) => {
 				const Icon = iconMap[social.icon];
 
@@ -49,6 +42,6 @@ export default function SocialIconButton() {
 					</M3eIconButton>
 				);
 			})}
-		</div>
+		</M3eButtonGroup>
 	);
 }

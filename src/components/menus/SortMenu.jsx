@@ -21,7 +21,7 @@ export default function SortMenu({ id, sortBy, onSortChange }) {
 		<>
 			<M3eIconButton id={buttonId} variant="tonal" width="wide">
 				<M3eMenuTrigger htmlFor={menuId} />
-				<Sort size={24} />
+				<Sort />
 			</M3eIconButton>
 			<M3eTooltip htmlFor={buttonId}>Sort Repositories</M3eTooltip>
 			<M3eMenu id={menuId}>

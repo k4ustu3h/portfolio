@@ -54,7 +54,7 @@ export default function SkillButton() {
 						key={skill.label}
 						variant="tonal"
 					>
-						<Icon size={18} slot="icon" />
+						<Icon slot="icon" />
 						{skill.label}
 					</M3eButton>
 				);

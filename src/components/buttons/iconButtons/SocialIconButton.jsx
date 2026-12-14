@@ -38,7 +38,7 @@ export default function SocialIconButton() {
 						href={social.link}
 						key={social.icon}
 					>
-						<Icon size={24} />
+						<Icon />
 					</M3eIconButton>
 				);
 			})}

@@ -41,7 +41,7 @@ export default function ScrollToTop() {
 			}}
 		>
 			<M3eFab onClick={handleClick} size="small">
-				<KeyboardArrowUp size={24} />
+				<KeyboardArrowUp />
 			</M3eFab>
 		</div>
 	);

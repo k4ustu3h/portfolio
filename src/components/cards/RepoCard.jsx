@@ -81,15 +81,15 @@ export default function RepoCard({ repo }) {
 			</div>
 			<M3eButtonGroup end slot="actions">
 				<M3eButton href={stargazersUrl} variant="tonal">
-					<StarIcon size={24} slot="icon" />
+					<StarIcon slot="icon" />
 					{stargazersCount}
 				</M3eButton>
 				<M3eButton href={forksUrl} variant="tonal">
-					<ForkRight size={24} slot="icon" />
+					<ForkRight slot="icon" />
 					{forksCount}
 				</M3eButton>
 				<M3eButton variant="tonal" style={{ display: languageOrNot }}>
-					<Code size={24} slot="icon" />
+					<Code slot="icon" />
 					{language}
 				</M3eButton>
 			</M3eButtonGroup>

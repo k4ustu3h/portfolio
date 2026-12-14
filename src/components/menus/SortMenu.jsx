@@ -1,5 +1,10 @@
 import { M3eIconButton } from "@m3e/react/icon-button";
-import { M3eMenu, M3eMenuItem, M3eMenuTrigger } from "@m3e/react/menu";
+import {
+	M3eMenu,
+	M3eMenuItemGroup,
+	M3eMenuItemRadio,
+	M3eMenuTrigger,
+} from "@m3e/react/menu";
 import { M3eTooltip } from "@m3e/react/tooltip";
 
 import { Sort } from "@nine-thirty-five/material-symbols-react/rounded";
@@ -20,24 +25,26 @@ export default function SortMenu({ id, sortBy, onSortChange }) {
 			</M3eIconButton>
 			<M3eTooltip htmlFor={buttonId}>Sort Repositories</M3eTooltip>
 			<M3eMenu id={menuId} variant="vibrant">
-				<M3eMenuItem
-					onClick={() => handleSortSelect("updated")}
-					selected={sortBy === "updated"}
-				>
-					Last Updated
-				</M3eMenuItem>
-				<M3eMenuItem
-					onClick={() => handleSortSelect("stars")}
-					selected={sortBy === "stars"}
-				>
-					Stars
-				</M3eMenuItem>
-				<M3eMenuItem
-					onClick={() => handleSortSelect("name")}
-					selected={sortBy === "name"}
-				>
-					Name (A-Z)
-				</M3eMenuItem>
+				<M3eMenuItemGroup>
+					<M3eMenuItemRadio
+						checked={sortBy === "updated"}
+						onClick={() => handleSortSelect("updated")}
+					>
+						Last Updated
+					</M3eMenuItemRadio>
+					<M3eMenuItemRadio
+						checked={sortBy === "stars"}
+						onClick={() => handleSortSelect("stars")}
+					>
+						Stars
+					</M3eMenuItemRadio>
+					<M3eMenuItemRadio
+						checked={sortBy === "name"}
+						onClick={() => handleSortSelect("name")}
+					>
+						Name (A-Z)
+					</M3eMenuItemRadio>
+				</M3eMenuItemGroup>
 			</M3eMenu>
 		</>
 	);

@@ -41,9 +41,8 @@ export default function Hero() {
 					display: "flex",
 					flexDirection: xs ? "column" : "row-reverse",
 					height: "85vh",
-					paddingBottom: xs ? "0px" : "32px",
-					paddingLeft: xs ? "32px" : "64px",
-					paddingRight: xs ? "32px" : "64px",
+					paddingBottom: xs ? undefined : "32px",
+					paddingInline: xs ? "32px" : "64px",
 				}}
 			>
 				<div
@@ -90,9 +89,7 @@ export default function Hero() {
 			<div
 				style={{
 					bottom: "-14px",
-					left: 0,
 					position: "relative",
-					width: "100%",
 				}}
 			>
 				<SquigglyLine />

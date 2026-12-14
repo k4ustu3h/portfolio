@@ -1,13 +1,6 @@
-import useMediaQuery from "@/hooks/useMediaQuery";
-
-import breakpoints from "@/styles/breakpoints.json";
-
 import SocialIconButton from "@/components/buttons/iconButtons/SocialIconButton";
 
 export default function Footer() {
-	const sm = useMediaQuery(breakpoints.width.sm);
-	const xs = useMediaQuery(breakpoints.width.xs);
-
 	return (
 		<footer
 			style={{
@@ -22,16 +15,7 @@ export default function Footer() {
 				zIndex: 0,
 			}}
 		>
-			<div
-				style={{
-					alignItems: "center",
-					display: "flex",
-					flexDirection: sm || xs ? "column" : "row",
-					gap: "8px",
-				}}
-			>
-				<SocialIconButton />
-			</div>
+			<SocialIconButton />
 		</footer>
 	);
 }

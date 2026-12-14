@@ -14,7 +14,6 @@ body {
 }
 
 :not(:defined) {
-	opacity: 0;
 	visibility: hidden;
 }
 
@@ -28,28 +27,23 @@ body {
 	content: "_";
 }
 
+.logo,
+.logo-monochrome {
+	font-family: var(--font-afacad);
+	font-style: italic;
+	font-weight: bold;
+	user-select: none;
+}
+
 .logo {
 	animation: gradient 8s ease-in-out infinite;
 	background: linear-gradient(90deg, #d50000, #a0f, #2962ff);
 	background-clip: text;
 	background-size: 200% 200%;
-	font-family: var(--font-afacad);
 	font-size: 48px;
-	font-style: italic;
-	font-weight: bold;
 	margin-left: 24px;
-	transition: background 0.5s ease;
-	user-select: none;
 	-webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
-}
-
-.logo-monochrome {
-	font-family: var(--font-afacad);
-	font-size: 1em;
-	font-style: italic;
-	font-weight: bold;
-	user-select: none;
 }
 
 .Hero {
@@ -61,13 +55,11 @@ body {
 }
 
 .hero-primary-heading {
-	font-variation-settings:
-		"ROND" 100,
-		"wdth" 110;
-	font-weight: 700;
 	text-decoration: underline;
-	transition: 150ms linear;
-	transition-property: font-weight, letter-spacing, font-variation-settings;
+	transition:
+		font-weight 150ms linear,
+		letter-spacing 150ms linear,
+		font-variation-settings 150ms linear;
 }
 
 .hero-primary-heading:hover {
@@ -92,13 +84,16 @@ div:hover > .lock-screen-image {
 		"ROND" 100,
 		"wdth" 100;
 	font-weight: 550;
-	transition: 250ms linear;
-	transition-property:
-		background-color, font-variation-settings, font-weight, color;
+	position: relative;
+	transition:
+		background-color 250ms linear,
+		font-variation-settings 250ms linear,
+		font-weight 250ms linear,
+		color 250ms linear;
 }
 
 .lock-screen-overlay:hover {
-	background-color: rgba(0, 0, 0, 1);
+	background-color: #000;
 	color: white;
 	font-variation-settings:
 		"ROND" 100,
@@ -113,7 +108,6 @@ div:hover > .lock-screen-image {
 .masonry-grid {
 	display: flex;
 	margin-left: -16px;
-	width: auto;
 }
 
 .masonry-grid-column {
@@ -123,6 +117,18 @@ div:hover > .lock-screen-image {
 
 .masonry-grid-column > div {
 	margin-bottom: 16px;
+}
+
+.page-content {
+	position: relative;
+	z-index: 1;
+}
+
+.repos-section-header {
+	align-items: center;
+	display: flex;
+	justify-content: space-between;
+	padding-block: 32px;
 }
 
 .social-icon-buttons {

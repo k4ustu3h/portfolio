@@ -32,12 +32,9 @@ export default function LockScreen() {
 				src={wallpaper.src}
 				style={{
 					objectFit: "cover",
-					objectPosition: "center",
 				}}
 			/>
-			<div style={{ height: "100%", position: "relative" }}>
-				<LockScreenOverlay />
-			</div>
+			<LockScreenOverlay />
 		</div>
 	);
 }

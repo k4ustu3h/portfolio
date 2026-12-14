@@ -21,48 +21,34 @@ export default function AnimatedShapes({ xs }) {
 	}, []);
 
 	return (
-		<>
-			<div
+		<div
+			style={{
+				alignItems: "flex-end",
+				display: "flex",
+				gap: "2vw",
+				paddingBottom: xs ? "12px" : "32px",
+			}}
+		>
+			<M3eShape
+				name={shapeOne}
 				style={{
-					alignItems: "flex-end",
-					display: "flex",
-					gap: "2vw",
-					paddingBottom: xs ? "12px" : "32px",
+					animation: "spin 10s linear infinite",
+					transition: "all 0.5s ease",
+					"--m3e-shape-container-color":
+						"var(--md-sys-color-secondary)",
+					"--m3e-shape-size": xs ? "16vw" : "6vw",
 				}}
-			>
-				<div
-					style={{
-						animation: "spin 10s linear infinite",
-						display: "flex",
-						"--m3e-shape-container-color":
-							"var(--md-sys-color-secondary)",
-					}}
-				>
-					<M3eShape
-						name={shapeOne}
-						style={{
-							transition: "all 0.5s ease",
-							"--m3e-shape-size": xs ? "16vw" : "6vw",
-						}}
-					/>
-				</div>
-				<div
-					style={{
-						animation: "spin 15s linear infinite reverse",
-						display: "flex",
-						"--m3e-shape-container-color":
-							"var(--md-sys-color-tertiary)",
-					}}
-				>
-					<M3eShape
-						name={shapeTwo}
-						style={{
-							transition: "all 0.5s ease",
-							"--m3e-shape-size": xs ? "10vw" : "4vw",
-						}}
-					/>
-				</div>
-			</div>
-		</>
+			/>
+			<M3eShape
+				name={shapeTwo}
+				style={{
+					animation: "spin 15s linear infinite reverse",
+					transition: "all 0.5s ease",
+					"--m3e-shape-container-color":
+						"var(--md-sys-color-tertiary)",
+					"--m3e-shape-size": xs ? "10vw" : "4vw",
+				}}
+			/>
+		</div>
 	);
 }

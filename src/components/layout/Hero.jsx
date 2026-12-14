@@ -17,18 +17,17 @@ export default function Hero() {
 				color: "var(--md-sys-color-on-surface)",
 				display: "flex",
 				flexDirection: xs ? "column" : "row-reverse",
-				gap: xs ? "48px" : "0px",
+				gap: xs ? "48px" : undefined,
 				height: "85vh",
 				paddingBottom: xs ? "80px" : "48px",
-				paddingLeft: xs ? "32px" : "64px",
-				paddingRight: xs ? "32px" : "64px",
+				paddingInline: xs ? "32px" : "64px",
 			}}
 		>
 			<div
 				style={{
 					display: "flex",
 					justifyContent: "center",
-					paddingBottom: xs ? "0px" : "16px",
+					paddingBottom: xs ? undefined : "16px",
 					width: xs ? "100%" : "50%",
 				}}
 			>
@@ -41,8 +40,8 @@ export default function Hero() {
 					display: "flex",
 					flexDirection: "column",
 					fontSize: xs ? "8vw" : "4vw",
-					gap: xs ? 0 : ".6vw",
-					marginBottom: xs ? "0px" : "32px",
+					gap: xs ? undefined : ".6vw",
+					marginBottom: xs ? undefined : "32px",
 					width: xs ? "100%" : "50%",
 				}}
 			>

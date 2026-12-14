@@ -24,7 +24,7 @@ export default function BasicClock() {
 	const minutes = formattedTime(time.getMinutes());
 
 	const getLetterSpacing = (value) =>
-		String(value).includes("1") ? "2px" : "normal";
+		String(value).includes("1") ? "2px" : undefined;
 
 	return (
 		<div
@@ -32,24 +32,18 @@ export default function BasicClock() {
 				alignItems: "center",
 				display: "flex",
 				flexDirection: "column",
+				fontSize,
 				gap: "2rem",
+				lineHeight,
 			}}
 		>
-			<div
-				style={{
-					fontSize,
-					lineHeight,
-					letterSpacing: getLetterSpacing(hours),
-				}}
-			>
+			<div style={{ letterSpacing: getLetterSpacing(hours) }}>
 				{hours}
 			</div>
 			<div
 				style={{
-					fontSize,
-					lineHeight,
-					marginTop,
 					letterSpacing: getLetterSpacing(minutes),
+					marginTop,
 				}}
 			>
 				{minutes}

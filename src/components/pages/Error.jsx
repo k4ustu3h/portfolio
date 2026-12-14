@@ -7,7 +7,7 @@ import NavBar from "@/components/surfaces/NavBar";
 export default function Error() {
 	return (
 		<>
-			<div style={{ position: "relative", zIndex: 1 }}>
+			<div className="page-content">
 				<NavBar />
 				<Hero />
 			</div>

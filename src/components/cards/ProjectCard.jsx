@@ -45,7 +45,6 @@ export default function ProjectCard() {
 						key={project.heading}
 						style={{
 							display: "flex",
-							flexDirection: "row",
 							justifyContent: "space-around",
 						}}
 					>
@@ -54,15 +53,15 @@ export default function ProjectCard() {
 								className="rounded-heading"
 								size="small"
 								slot="header"
-								style={{ display: "flex", alignItems: "start" }}
+								style={{ alignItems: "start" }}
 								variant="headline"
 							>
 								{project.heading}
-								<div style={{ flexGrow: 1 }} />
 								{isSmall && (
 									<div
 										style={{
 											fontSize: "48px",
+											marginInlineStart: "auto",
 											padding: "8px",
 										}}
 									>

@@ -26,7 +26,6 @@ export default function Repos() {
 
 	const breakpointColumnsObj = {
 		default: 3,
-		1200: 3,
 		900: 2,
 		600: 1,
 	};
@@ -68,11 +67,10 @@ export default function Repos() {
 	return (
 		<LazyMotion features={domMax}>
 			<div
+				className="page-content"
 				style={{
 					backgroundColor: "var(--md-sys-color-background)",
 					paddingBottom: "32px",
-					position: "relative",
-					zIndex: 1,
 				}}
 			>
 				<NavBar />
@@ -85,14 +83,7 @@ export default function Repos() {
 					}}
 				>
 					<div>
-						<div
-							style={{
-								alignItems: "center",
-								display: "flex",
-								justifyContent: "space-between",
-								padding: "32px 0",
-							}}
-						>
+						<div className="repos-section-header">
 							<M3eHeading size="small" variant="display">
 								Source Repositories
 							</M3eHeading>
@@ -125,14 +116,7 @@ export default function Repos() {
 					</div>
 					<M3eDivider style={{ marginBlock: "64px" }} />
 					<div>
-						<div
-							style={{
-								alignItems: "center",
-								display: "flex",
-								justifyContent: "space-between",
-								paddingBlock: "32px",
-							}}
-						>
+						<div className="repos-section-header">
 							<M3eHeading size="small" variant="display">
 								Forked Repositories
 							</M3eHeading>

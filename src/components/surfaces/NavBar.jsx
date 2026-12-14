@@ -11,7 +11,7 @@ import breakpoints from "@/styles/breakpoints.json";
 
 import ScrollToTop from "@/components/buttons/ScrollToTop";
 
-export default function NavBar({ bgColor = "var(--md-sys-color-surface)" }) {
+export default function NavBar({ bgColor }) {
 	const xs = useMediaQuery(breakpoints.width.xs);
 
 	const router = useRouter();
@@ -37,7 +37,7 @@ export default function NavBar({ bgColor = "var(--md-sys-color-surface)" }) {
 				style={{
 					fontVariationSettings: `"ROND" 100`,
 					padding: "16px",
-					"--m3e-app-bar-container-color": bgColor,
+					...(bgColor && { "--m3e-app-bar-container-color": bgColor }),
 				}}
 			>
 				<M3eHeading slot="leading" className="logo">

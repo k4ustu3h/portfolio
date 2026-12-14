@@ -10,12 +10,7 @@ import NavBar from "@/components/surfaces/NavBar.jsx";
 export default function Home() {
 	return (
 		<>
-			<div
-				style={{
-					position: "relative",
-					zIndex: 1,
-				}}
-			>
+			<div className="page-content">
 				<NavBar />
 				<Hero />
 				<About />

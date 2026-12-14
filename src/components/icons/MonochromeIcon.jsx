@@ -3,7 +3,6 @@ export default function MonochromeIcon({ children, size }) {
 		<div
 			style={{
 				alignItems: "center",
-				alignSelf: "center",
 				backgroundColor: "var(--md-sys-color-surface)",
 				borderRadius: "50%",
 				color: "var(--md-sys-color-on-surface)",

@@ -25,9 +25,7 @@ export default function Projects() {
 			<div
 				style={{
 					bottom: "-14px",
-					left: 0,
 					position: "relative",
-					width: "100%",
 				}}
 			>
 				<SquigglyLine fillColor={bgColor} />

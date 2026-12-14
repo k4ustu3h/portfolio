@@ -61,11 +61,11 @@ export default function RepoCard({ repo }) {
 				>
 					{name}
 				</M3eHeading>
-				<div style={{ flexGrow: 1 }} />
 				<Archive
 					size={24}
 					style={{
 						display: archivedInBox,
+						marginInlineStart: "auto",
 					}}
 				/>
 			</div>

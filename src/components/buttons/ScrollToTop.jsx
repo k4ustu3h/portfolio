@@ -40,7 +40,7 @@ export default function ScrollToTop() {
 				zIndex: 20,
 			}}
 		>
-			<M3eFab onClick={handleClick} size="small">
+			<M3eFab onClick={handleClick} size="small" variant="tertiary">
 				<KeyboardArrowUp />
 			</M3eFab>
 		</div>

@@ -16,7 +16,7 @@ export default function LockScreen() {
 		<div
 			style={{
 				aspectRatio: "9 / 20",
-				borderRadius: "32px",
+				borderRadius: "var(--md-sys-shape-corner-extra-large)",
 				color: "var(--md-sys-color-primary)",
 				height: xs ? "60vh" : "80vh",
 				overflow: "hidden",

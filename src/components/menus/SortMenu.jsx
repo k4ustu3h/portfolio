@@ -24,7 +24,7 @@ export default function SortMenu({ id, sortBy, onSortChange }) {
 				<Sort size={24} />
 			</M3eIconButton>
 			<M3eTooltip htmlFor={buttonId}>Sort Repositories</M3eTooltip>
-			<M3eMenu id={menuId} variant="vibrant">
+			<M3eMenu id={menuId}>
 				<M3eMenuItemGroup>
 					<M3eMenuItemRadio
 						checked={sortBy === "updated"}
